@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <script>
+    function calculateGST(price, gstRate) {
+      let gstAmount = (price * gstRate) / 100;
+      return price + gstAmount;
+    }
+    console.log("Price with GST:", calculateGST(2000, 18));
+  </script>
+</body>
+</html>
